@@ -1,0 +1,19 @@
+all:
+  children:
+
+    local:
+      hosts:
+        localhost:
+          ansible_connection: local
+
+    deb:
+      hosts:
+        debian:
+          ansible_connection: community.docker.docker
+          ansible_host: ubuntu
+
+    el:
+      hosts:
+        centos:
+          ansible_connection: community.docker.docker
+          ansible_host: centos7
